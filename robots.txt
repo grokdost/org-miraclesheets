@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://org-miraclesheets.onrender.com/sitemap.xml
